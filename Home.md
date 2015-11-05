@@ -1,3 +1,5 @@
-Predict disease based on symptoms given by user. 
+# Medi-buddy
 
-We use simple decision tree for prediction. 
+## Predict disease based on symptoms given by user. 
+
+### We use simple decision tree for prediction. 
